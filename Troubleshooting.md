@@ -28,7 +28,7 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 ## <a name="ts_dsiware" />After doing the DSiWare Downgrade, my hacked save is gone
 
 1. If you don't have the game at all, link the NNID you bought the game with to **3DS #2** and download it on **3DS #2**
-1. On **3DS #1**, do [DSiWare Downgrade - Section III - Installing the save]()
+1. On **3DS #1**, do [DSiWare Downgrade - Section III - Installing the save](DSiWare-Downgrade#section-iii---installing-the-save)
 3. On **3DS #1**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to your SD card
 4. Either put **3DS #1**'s SD card in **3DS #2**, or rename the `Nintendo 3DS` on **3DS #2**'s SD card and copy the `Nintendo 3DS` folder from **3DS #1**'s SD card to **3DS #2**'s SD card
 4. On **3DS #2**, go to System Settings, "Data Management", "DSiWare", then copy your DSiWare game to the system

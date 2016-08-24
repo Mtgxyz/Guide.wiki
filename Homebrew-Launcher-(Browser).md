@@ -36,7 +36,6 @@ If you are using a game for hax because your browser version is incompatible, yo
 8. Navigate to `http://yls8.mtheall.com/3dsbrowserhax_auto.php`
     + You can also load the page by scanning the following QR code (press (L + R) on the home menu, then tap the QR icon on the bottom screen)     
 ![browserhax_auto](https://yls8.mtheall.com/3dsbrowserhax_auto_qrcode.png)
-    + If you get a slider, zoom all the way in on it, then tap the very right edge of it; this can take quite a few tries
     + If you get an error, [follow this troubleshooting guide](Troubleshooting#ts_browser)
 9. Your console should load the homebrew menu
 10. Open the menuhax_manager application

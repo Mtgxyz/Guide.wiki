@@ -16,11 +16,11 @@ After this process, only Old 3DSs will be able to access the eShop after creatin
 *(if your device is not from one of these regions, just pick one that matches your device type)*:
   +    <a href="https://plailect.github.io/Guide/9.2.0-20E_ctrtransfer_n3DS.torrent" target="_blank">New 3DS 9.2.0 - EUR - ctrtransfer</a> ([mirror](https://mega.nz/#!lxcWTTCJ!AP8xIzlwdqsGOHRDHpVGhOR-grpPmjFVTTdocpUtt3w)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDYU5OSUg2NS1zajQ))  
   +    <a href="https://plailect.github.io/Guide/9.2.0-20J_ctrtransfer_n3DS.torrent" target="_blank">New 3DS 9.2.0 - JPN - ctrtransfer</a> ([mirror](https://mega.nz/#!llUzGZCK!D_e8RfhzUnBFX9sBv-bQXXBJ1ARftMyrLxPCZsCNvrY)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDcWF2dFNNeERPTFk))    
-  +    <a href="https://plailect.github.io/Guide/9.2.0-20U_ctrtransfer_n3DS.torrent" target="_blank">New 3DS 9.2.0 - USA - ctrtransfer</a> ([mirror](https://mega.nz/#!1gF1SLTC!Lg8z7FKvdxdc3iOTGX9GWmMX33dQfVGPPklrRNCkTE0)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDalhTaEhDekxlWjg))    
+  +    <a href="https://plailect.github.io/Guide/9.2.0-20U_ctrtransfer_n3ds.torrent" target="_blank">~~New 3DS 9.2.0 - USA - ctrtransfer~~</a> ([~~mirror~~]()) ([~~mirror~~]()) *(there was a problem with this image, I am currently uploading a replacement)*      
 ~
-  +    <a href="https://plailect.github.io/Guide/9.2.0-20E_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - EUR - ctrtransfer</a> ([mirror](https://mega.nz/#!dt1j1abR!-DXxty0Ca9ERXMM_5WPIu9bOkdy3DP1A96VrIxW0FjQ)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDblQ1ZXNZcXkzLWM))    
-  +    <a href="https://plailect.github.io/Guide/9.2.0-20J_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - JPN - ctrtransfer</a> ([mirror](https://mega.nz/#!4p1xVDyZ!VITvzSRRdUfdsgg_t00LSut9ItAB_mEqxeTqk8NgBPM)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdEQ5NmNUclFsdTQ))    
-  +    <a href="https://plailect.github.io/Guide/9.2.0-20U_ctrtransfer_o3ds.torrent" target="_blank">Old 3DS or 2DS 9.2.0 - USA - ctrtransfer</a> ([mirror](https://mega.nz/#!k8lkjYIR!Bf2CMM4iP1VuNwWaCMnl8WvJFNkX2pQ3H4J_5P_tDDA)) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDYW1tbUhtblBBdVU))
+  +    <a href="https://plailect.github.io/Guide/9.2.0-20E(Full).torrent" target="_blank">Old 3DS or 2DS 9.2.0 - EUR</a> ([mirror](https://mega.nz/#!xh0wCRYQ!AaxVlej5jG4YPthojiI403alEtYfrkqq4FfdTy10EcU)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDT0oxaGxPSmJ5Rlk/view?usp=sharing))    
+  +    <a href="https://plailect.github.io/Guide/9.2.0-20J(Full).torrent" target="_blank">Old 3DS or 2DS 9.2.0 - JPN</a> ([mirror](https://mega.nz/#!dxMUgTDL!sWvpVP4yWL_H66sOMG9VCJh3xMGG0_GgaX22gTpRE24)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDNnNrXzh4UlFPNzQ/view?usp=sharing))    
+  +    <a href="https://plailect.github.io/Guide/9.2.0-20U(Full).torrent" target="_blank">Old 3DS or 2DS 9.2.0 - USA</a> ([mirror](https://mega.nz/#!VsMTFDIR!-TfpWoCcCNEky-EfWHFDb1Cf6Ob0VJL0oF01J2YD2Cs)) ([mirror](https://drive.google.com/file/d/0BzPfvjeuhqoDRVY4YWVsMjVqTkU/view?usp=sharing))
 
 #### Instructions
 
@@ -46,16 +46,11 @@ After this process, only Old 3DSs will be able to access the eShop after creatin
 
 6. Press (Start) then hold (Up) to reboot into arm9loaderhax GodMode9
 **(Be VERY careful with this tool, it can brick you if you misuse it, even with arm9loaderhax installed!)**
-14. Navigate to `SYSNAND CTRNAND` -> `data` -> (32 Character ID) -> `sysdata` -> `00010038`
-15. Hold down the (R) trigger, then press X on `00000000` to rename this file
-16. Press Up once to change the name to `10000000`
-17. Press (A) to save changes
-18. Press (A) to unlock SysNAND writing, then input the key combo given
-18. Navigate back to the Main Menu
 14. Navigate to `SYSNAND CTRNAND` -> `rw` -> `sys`
 15. Press (Y) on `SecureInfo_A` to copy it
 16. Press (Y) to paste a copy of `SecureInfo_A`
 17. Select "Copy path(s)"
+18. Press (A) to unlock SysNAND writing, then input the key combo given
 20. Select "Choose new name"
 20. Use the D-Pad to rename the file to `SecureInfo_C`, pressing (A) when you're done (overwrite any existing `SecureInfo_C`)
 18. Scroll down to the `SecureInfo_C` you just pasted

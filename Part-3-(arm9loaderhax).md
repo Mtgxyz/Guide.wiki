@@ -101,7 +101,7 @@ During this process, we also setup programs such as the following:
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
-4. If you restored a 3.X or 4.X NAND, copy the following firmware file to `/luma/`
+4. If are on a 3.X or 4.X NAND, copy the following firmware file to `/luma/`
     + New 3DS: [`firmware.bin`](https://mega.nz/#!U91yCaoR!JU1lB8ZqlihyHXcUCwQs95X4-xIzCF8au3RVq8CbKQw) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDdm9wODhtUDRVMjg))
     + Old 3DS: [`firmware.bin`](https://mega.nz/#!5hsSTK6Q!u3o0qQ8BTcnEXj11kHizg3yKXPxH-JXGNBlKi22YrO0) ([mirror](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDQU9DOXZFenRqaXc))
 6. Reinsert your SD card into your 3DS
@@ -126,6 +126,7 @@ During this process, we also setup programs such as the following:
 ##### Section VI - Finalizing setup
 
 6. Update your CFW SysNAND to the latest version using system settings (if it is not already)
+    + If you copied a `firmware.bin` to `/luma/` earlier, delete it after updating or you won't be able to boot
 8. Open Health and Safety (which is now FBI)
 9. Select "SD"
 9. Select "cias"

@@ -4,6 +4,8 @@ If you downgrade to 2.1.0 on **New 3DS** or **2DS** and **left Wireless Communic
 
 ___
 
+#### Overview of steps
+
 The OTP is a console unique region from which console specific keys seem to be derived, although it is unknown how.
 
 The OTP is a requirement to use arm9loaderhax, which gets you, among other things, 100% boot rate and very early ARM9 kernel access allowing you to unbrick yourself without a hardmod and use other awesome tools.
@@ -11,8 +13,6 @@ The OTP is a requirement to use arm9loaderhax, which gets you, among other thing
 Since version 3.0, the OTP is locked out early in sysNAND boot. There is a New 3DS only exploit that works on 9.6, but it requires extra hardware. The solution we are using is to flash a 2.1.0 [CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) partition and firmware to the device, allowing us to retrieve the OTP.
 
 More info [here](OTP-Info) and [here](https://3dbrew.org/wiki/OTP_Registers).
-
-#### Overview of steps
 
 In this section, we will be flashing your console's [CTRNAND](https://www.3dbrew.org/wiki/Flash_Filesystem#CTR_partition) partition to 2.1.0 in order to take advantage of an oversight in 2.1.0 for the purpose of extracting the [OTP](OTP-Info) unique to your console. This OTP file is required to install arm9loaderhax, and **cannot** be shared with other consoles.
 

@@ -101,6 +101,7 @@ During this process, we also setup programs such as the following:
     + EUR Region: Delete `00000098`
     + JPN Region: Delete `00000082`
     + USA Region: Delete `0000008f`
+4. If you restored a 3.X or 4.X NAND, [follow the instructions at the top of this page](https://github.com/AuroraWright/Luma3DS/wiki/Installation-and-Upgrade)
 6. Reinsert your SD card into your 3DS
 4. Your device should now be able to boot properly once more.
   + If you get a black screen, [follow this troubleshooting guide](Troubleshooting#ts_sys_a9lh)

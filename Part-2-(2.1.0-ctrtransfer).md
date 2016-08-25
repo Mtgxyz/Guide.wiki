@@ -36,6 +36,7 @@ You should be in Decrypt9 for these steps. If you are not in Decrypt9, follow [P
 1. Go to "SysNAND Options", then "CTRNAND Transfer", then "Auto CTRNAND Transfer"
 2. Select the 2.1.0 ctrtransfer image when prompted by pressing (A)
 2. **Backup SysNAND to `NANDmin.bin` when prompted by pressing (A)**
+     + If you don't have enough space and this is skipped, just continue with the instructions; Part 3 accounts for this possibility
 3. Allow the transfer process to proceed automatically, this may take some time
 2. Once the transfer is complete, press (Select) to eject your SD card
 4. Delete the 2.1.0 ctrtransfer image from the `/files9/` folder on your SD card

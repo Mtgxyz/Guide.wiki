@@ -58,7 +58,7 @@ System Transfers can only be performed once a week.
 
 ##### Section II - Injecting FBI
 
-**If FBI is still injected into Health and Safety (check now), you can skip this section**
+**If FBI is still injected into Health and Safety (check now) or you have installed `FBI.cia`, you can skip this section**
 
 1. On **3DS #1**, open Hourglass9 from arm9loaderhax by holding (Start) on boot
 11. Go to "SysNAND Backup/Restore", then select the "Health&Safety Dump" option to dump Health & Safety to `hs.app` **(you can use Up and Down / Left and Right to change the name)**
@@ -69,7 +69,6 @@ System Transfers can only be performed once a week.
 16. Press (B), then go to "SysNAND Backup/Restore", then select the "Health&Safety Inject" option
 17. Press down once to select `FBI_inject_with_banner.app`, then press (A) and confirm to inject
 18. Go to the main menu, then press (Start) to reboot
-
 
 ##### Section III - Installing the save
 

@@ -67,4 +67,10 @@ After this process, only Old 3DSs will be able to access the eShop after creatin
 19. You should see both a `SecureInfo_A` and `SecureInfo_C` if everything was done properly. (`SecureInfo_C` is used in place of `SecureInfo_A` when using Luma3DS if it detects the file on boot)
 16. Press Start to reboot
 
-You can now update your region changed CFW SysNAND to the latest version
+##### Section III - Region Settings
+
+1. Open the System Settings
+2. Go to "Other Settings", "Profile", then "Region Settings"
+3. Select a country from the region you switched to
+4. If prompted, you do not need to set a state
+5. Update your region changed CFW SysNAND to the latest version

@@ -24,6 +24,7 @@ This happens occasionally, but the reason is unknown. The buttons will still wor
 1. Follow instructions as normal
    1. Press (Select) and arm9loaderhax will be installed
    2. The console will reboot
+      + If the console does not reboot, wait 10 seconds, then power off your 3DS by holding down the power button.
 
 ## <a name="ts_dsiware" />After doing the DSiWare Downgrade, my hacked save is gone
 

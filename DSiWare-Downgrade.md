@@ -115,7 +115,7 @@ System Transfers can only be performed once a week.
     + Do the rest of the sections and then the full guide on **3DS #2**, then wait one week, then System Transfer from **3DS #2** back to **3DS #1** *(remember you cannot transfer back from a New 3DS to an Old 3DS)*
     + Go to the settings and attempt sign back into your initial NNID, then call Nintendo and ask about the error you get
 3. Reboot **3DS #1** while holding Start to launch Hourglass9
-4. Go to SysNAND Backup/Restore and restore SysNAND from `sysNAND-A9LHAX.bin`
+4. Go to SysNAND Backup/Restore and restore SysNAND from `NANDmin.bin`
 
 ##### Section VI - Backing up 3DS #2's firmware
 

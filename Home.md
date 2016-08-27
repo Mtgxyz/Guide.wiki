@@ -1,35 +1,33 @@
-## If you were in the middle of the old guide, you can still access it by clicking [here](https://github.com/Plailect/Guide_RedNAND/wiki)
+## Falls du in der Mitte des alten Guides sein solltest, kannst du ihn immer noch auf ihn [hier](https://github.com/Plailect/Guide_RedNAND/wiki) zugreifen (Englisch).
 
-#### This guide needs *your* help to seed [these](https://github.com/Plailect/Guide/archive/gh-pages.zip) torrents!
+### Dieser Guide braucht *deine* Hilfe [diese](https://github.com/Mtgxyz/Guide/archive/gh-pages.zip) Torrents zu seeden.
 
-#### To use the [torrent](https://en.wikipedia.org/wiki/Torrent_file) files in this guide, you will need a torrent client like [this](https://sourceforge.net/projects/trqtw/) one
+### Um [Torrentdateien](https://de.wikipedia.org/wiki/BitTorrent) in diesem Guide benutzen zu können, brauchst du einen Torrentklienten wie [diesen](https://sourceforge.net/projects/trqtw/) hier.
 
-#### Read all of the introductory pages before proceeding.
+#### Bitte lies alle einleitenden Texte bevor du fortfährst
 
 ___
+**Bevor du mit dem Guide anfängst, musst du die Risiken des 3DS-Hackings kennen: JEDES MAL, wenn du dein System modifizierst, gibt es immer eine Chance für einen NICHT BEHEBBAREN Brick. Sie sind selten, aber weiterhin möglich, also solltest du SÄMTLICHE Anweisungen GENAU beachten.**
 
-**Before beginning the guide, you must know the risks of 3DS hacking: EVERY time you modify your system, there is always the potential for an UNRECOVERABLE brick. They're rare, but still a possibility so make sure you follow ALL directions EXACTLY.**
+Dieser Guide wurde erstellt, um den Benutzer dabei zu helfen einen komplett unmodifizierten 3DS mit unmodifizierter Firmware in einen mithilfe von arm9loaderhax mit benutzerdefinierter Firmware laufendenden 3DS zu verändern. (Was einem fast volle Kontrolle (für Dinge wie z.B. Software installieren) über das Gerät gibt)
 
-This guide is designed to help a user take a completely unmodified 3DS from full stock
-firmware to arm9loaderhax powered custom firmware (which allows almost full control of the device for things such as installing software to the home menu).
+**Es gab einige Verwirrung bei Benutzern, welche Gerätetypen sie haben und wie sie heißen. Auf [dieser](Geräteinformationen) Seite gibt es Bilder für jede Art 3DS.**
 
-**There has been some confusion among users about what devices they own and their names. See [this](Device-Info) page for images of each kind of 3DS.**
+Dieser Guide funktioniert auf dem new 3DS, dem alten 3DS und 2DS in ALLEN Regionen mit der Firmware 11.0.0 oder niedriger.
 
-This guide will work on New 3DS, Old 3DS, and 2DS in ALL regions on firmware 11.0.0 or below.
+Dieser Guide benutzt arm9loaderhax, die neuste und beste Methode für benutzerdefinierter Firmware, welche uns fast volle Kontolle über das System gibt - Millisekunden nach dem starten, was so ähnlich ist, wie BootMii für die Wii. Die Vorteile hiervon sind groß und deswegen ist es empfohlen dieses Guide anstelle von anderen, die sich auf veraltete Software verlassen (wie menuhax oder rxTools), zu verwenden.
 
-This guide uses arm9loaderhax, the newest and best method of Custom Firmware that gives us nearly full control of the system only milliseconds into boot, which is similar to the effect of BootMii for the Wii. The benefits of this are numerous, and as such it is recommended to use this guide over any other that relies on outdated software (such as menuhax or rxTools).
+**Wenn alles nach Plan geht, wirst du keine Daten verlieren und hast dasselbe wie, womit du angefangen hast (Spiele, NNID, Speicherdaten, etc. werden beibehalten).**
 
-**If everything goes according to plan, you will lose no data and end up with everything that you started with (games, NNID, saves, etc will be preserved).**
+Ein großer Teil des Guides sind langwierige NAND Sicherheitskopien und Downgrades, deshalb kann der gesamte Vorgang, aufgrund des langsamen Prozessors des 3DS', *mehrere* Stunden benötigen.
 
-A large part of this guide is lengthy NAND dumps and downgrades, so the entire process can take *several* hours thanks to the 3DS's slow processor.
+**ALLE Regionen sind nun kompatibel, aufgrund einer neuen Installationsmethode!**
 
-**ALL regions are now compatible thanks to the new method of installation!**
+Dieses Guide wurde von Plailect geschrieben, mithilfe den Leuten in #Cakey auf Freenode, die den Prozess verfeinert haben und Software geschrieben haben. Die Danksagungsseite enthalten alle, die daran mitgearbeitet haben. Dieser Guide würde nicht ohne sie existieren.
 
-This guide was written by me with the process refined and software developed by the fine folks over at #Cakey on Freenode. See the credits page for the full credits, this guide would not exist without them.
+**Deine SD-Karte sollte MBR als Partitionsstil haben. [Hier (Englisch)](http://www.howtogeek.com/245610/) kannst du herausfinden, welchen Partitionsstil deine SD-Karte hat und wie du ihn umwandeln kannst.**
 
-**Your SD card should be [MBR, not GPT](http://www.howtogeek.com/245610/)**.
-
-If you need to format a brand new SD card, you can use [this](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) tool set to an Allocation Unit Size of 32K.
+Falls du eine brandneue SD-Karte formatieren musst, kannst du [das hier](http://www.ridgecrop.demon.co.uk/index.htm?guiformat.htm) zum Setzen der Zuweisungseinheitengröße auf 32KiB benutzen.
 
 Sha256Sum | Zip File
 :---: | :---:

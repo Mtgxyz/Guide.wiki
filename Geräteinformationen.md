@@ -1,6 +1,6 @@
-This page is to help new users differentiate between the different 3DS devices.
+Diese Seite ist für neue Benutzer da, um den Unterschied zwischen den verschiedenen 3DS-Geräten darzustellen.
 
-The colors may vary, but note the button placement and features of each device carefully.
+Die Farben können variieren, aber beachte die Platzierung der Knöpfe und die Merkmale der jeweiligen Geräte genau.
 
 ##New 3DS
 
@@ -8,7 +8,7 @@ The colors may vary, but note the button placement and features of each device c
 
 ![New 3DS XL](http://i.imgur.com/UB1210Am.jpg)
 
-##Old 3DS
+##Alter 3DS
 
 ![Old 3DS](http://i.imgur.com/uFKhKTVm.jpg)
 

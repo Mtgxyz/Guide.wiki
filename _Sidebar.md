@@ -4,7 +4,7 @@
 
 [OTP Info](OTP-Info)    
 [NAND Size](NAND-Size)    
-[Device Info](Device-Info)    
+[Geräteinformationen](Geräteinformationen)    
 
 
 [Part 1 - Decrypt9](Part-1-(Decrypt9))      
